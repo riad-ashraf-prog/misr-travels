@@ -1,0 +1,37 @@
+
+body {
+    background-color: #102638;
+}
+
+h1 {
+    color: #b49a43;
+    font-size: 32px;
+}
+
+.intro {
+    color: white;
+    font-size: 18px;
+}
+
+.parent {
+    background-color: #405f91;
+}
+
+.item {
+    width: 49%;
+    height: 145px;
+    display: inline-block;
+}
+
+.item p {
+    width: 60%;
+    display: inline-block;
+    color: black;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.item img {
+    width: 39%;
+    height: 140px;
+}
